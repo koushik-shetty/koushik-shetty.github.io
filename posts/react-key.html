@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Key about Key - React [WIP] · Koushik Shetty</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="name" href="/">Koushik Shetty</a>
+      <nav>
+        <a href="/">Posts</a>
+        <a href="/about.html">About</a>
+        <a href="/assets/koushik-shetty.pdf">Résumé</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article>
+      <h1>Key about Key - React [WIP]</h1>
+      <p class="meta"><time datetime="2017-05-23">May 23, 2017</time> · React, key, javascript</p>
+
+      <p>React components can have a special <code>prop</code> called <code>key</code>. This prop is important when a <strong>array</strong> of components is rendered, in a loop. i.e they are used when you turn an array of your data to a list of react elements.</p>
+
+      <p>This prop serves one important purpose: <strong>Caching</strong><br>
+      <code>Key</code> provides the identity to a component within the list and react uses this identity to cache the component while rendering.</p>
+
+      <h4><strong>Why is <code>key</code> important?</strong></h4>
+      <p>As mentioned above <code>key</code> helps in caching. This is not usable prop for the component itself, meaning that we cannot access it.
+      When react tries to render this array, it checks if the component with the key is present in its instance cache or not. if it is not present then it creates the instance of the component and renders the DOM that it represents(create lifecycle) else it uses the already created instance and renders the DOM with the updated <code>props</code>(and<code>state</code>) (update lifecycle). This is a lot of performace boost which will avoid uneccessary painting, going hand in hand with reacts VDOM technology.</p>
+
+<pre><code>&lt;Item key={i} data={data}/&gt;</code></pre>
+    </article>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <a href="https://github.com/koushik-shetty">GitHub</a>
+      <a href="https://www.linkedin.com/in/koushik-shetty/">LinkedIn</a>
+      <a href="https://twitter.com/KoushikShettyN3">Twitter</a>
+    </div>
+  </footer>
+</body>
+</html>
